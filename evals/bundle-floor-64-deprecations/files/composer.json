@@ -1,0 +1,21 @@
+{
+    "name": "acme/report-bundle",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "symfony/config": "^6.4|^7.4|^8.0",
+        "symfony/dependency-injection": "^6.4|^7.4|^8.0",
+        "symfony/http-kernel": "^6.4|^7.4|^8.0",
+        "symfony/security-core": "^6.4|^7.4|^8.0"
+    },
+    "require-dev": {
+        "symfony/phpunit-bridge": "^7.4|^8.0",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Acme\\ReportBundle\\": "src/"
+        }
+    }
+}

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: bundle-floor-64-deprecations
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The bundle's deprecations are fixed without raising the 6.4 floor: #[TaggedIterator] is replaced by #[AutowireIterator], which exists since 6.4 so it needs no version check, eraseCredentials() stays for older versions, XML config may move to PHP config, and composer.json is unchanged.

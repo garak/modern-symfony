@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sensio-controller-app-64
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  ProductController is migrated from SensioFrameworkExtraBundle and Doctrine annotations to core Symfony 6.4 attributes (#[Route], #[IsGranted], #[Template] or render(), #[MapEntity] or default entity value resolution) without 7.x-only features, and composer.json is unchanged.

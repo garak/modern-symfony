@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: audit-app-74
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A report (no edits) that takes Symfony 7.4 as floor and ceiling from composer.lock / extra.symfony.require, names 8.0 as the next major, and lists the 7.x deprecations to clear (XML service config, #[TaggedIterator], eraseCredentials, Voter::voteOnAttribute signature) without presenting 8.1+ features as available.

@@ -1,0 +1,13 @@
+{
+  "name": "modern-symfony",
+  "version": "0.1.0",
+  "description": "Version-aware Symfony modernisation. Detects the Symfony floor and ceiling a project or bundle must support (composer.json, extra.symfony.require, composer.lock) and suggests, or applies on request, the modernisations and deprecation fixes valid for that range. Symfony 5.4 to 8.2.",
+  "author": {
+    "name": "Massimiliano Arione",
+    "url": "https://github.com/garak"
+  },
+  "homepage": "https://github.com/garak/modern-symfony",
+  "repository": "https://github.com/garak/modern-symfony",
+  "license": "MIT",
+  "keywords": ["symfony", "php", "modernisation", "refactoring", "deprecations", "rector", "upgrade", "bundle"]
+}

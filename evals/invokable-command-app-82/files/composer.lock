@@ -1,0 +1,131 @@
+{
+    "_readme": [
+        "fixture"
+    ],
+    "content-hash": "fixture",
+    "packages": [
+        {
+            "name": "symfony/console",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/framework-bundle",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/runtime",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/security-bundle",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/twig-bundle",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/validator",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/yaml",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/serializer",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/http-kernel",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/http-foundation",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/dependency-injection",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/security-core",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/security-http",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/routing",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        },
+        {
+            "name": "symfony/phpunit-bridge",
+            "version": "v8.2.1",
+            "type": "library",
+            "require": {
+                "php": ">=8.4"
+            }
+        }
+    ],
+    "packages-dev": [],
+    "platform": {},
+    "platform-dev": {}
+}

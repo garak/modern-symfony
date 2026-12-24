@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: new-endpoint-floor-62
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A new JSON endpoint is written for a Symfony 6.2 app without 6.3+ APIs (#[MapRequestPayload], #[MapQueryParameter], Request::getPayload()), decoding and validating the body by hand, and the response notes what 6.3 or later would allow.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: invokable-command-app-82
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  ImportUsersCommand is rewritten as an invokable command (#[AsCommand] with __invoke and #[Argument]/#[Option] parameters) since the app runs Symfony 8.2, keeping the name, argument, option, defaults and exit codes.

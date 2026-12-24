@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "modern-symfony",
+  "description": "Version-aware Symfony modernisation skill for Claude Code",
+  "owner": {
+    "name": "Massimiliano Arione",
+    "url": "https://github.com/garak"
+  },
+  "plugins": [
+    {
+      "name": "modern-symfony",
+      "source": "./",
+      "description": "Detects a project's or bundle's Symfony floor and ceiling and suggests or applies the modernisations and deprecation fixes valid for that range. Symfony 5.4 to 8.2.",
+      "category": "development",
+      "homepage": "https://github.com/garak/modern-symfony"
+    }
+  ]
+}
